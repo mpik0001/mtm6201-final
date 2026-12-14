@@ -53,3 +53,38 @@
     outline: 2px solid var(--background-color);
     outline-offset: 3px;
 }
+
+/* Makes the photo fill its available space. Setting the height to auto
+keeps the photo from stretching as it gets wider or narrower. */
+.hero-photo img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+/* Shows an outline when someone tabs to the Learn more link.
+   The offset leaves a small gap between the link and the outline. */
+.hero-link:focus-visible {
+    outline: 2px solid var(--primary-color);
+    outline-offset: 4px;
+}
+
+/* Keep the text above the photo on smaller screens. At 1024px,
+   put them side by side and give the photo the wider column. */
+@media (min-width: 1024px) {
+    .hero {
+        display: grid;
+        grid-template-columns: 2fr 3fr;
+        align-items: center;
+        gap: 32px;
+        padding: 40px;
+    }
+
+    .hero h1 {
+        font-size: 3rem;
+    }
+
+    .hero-photo {
+        margin-top: 0;
+    }
+}
