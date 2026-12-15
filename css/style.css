@@ -134,3 +134,58 @@ keeps the photo from stretching as it gets wider or narrower. */
         grid-template-columns: 1fr 1fr 1fr;
     }
 }
+
+.menu {
+    padding: 24px;
+    background-color: var(--background-color);
+}
+
+.menu-grid {
+    display: grid;
+    gap: 16px;
+}
+
+.menu-card {
+    background-color: #fff;
+    border: 1px solid var(--primary-color);
+}
+
+/* Use the same shape for each photo so the card headings line up. */
+.menu-card img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+}
+
+.menu-card h2,
+.menu-card p {
+    margin: 16px;
+}
+
+/* Add columns as the screen gets wider so each card has room for its text. */
+@media (min-width: 768px) {
+    .menu-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+@media (min-width: 1024px) {
+    .menu-grid {
+        grid-template-columns: 1fr 1fr 1fr;
+    }
+}
+
+.site-footer {
+    padding: 16px;
+    background-color: var(--primary-color);
+}
+
+.site-footer .site-logo {
+    display: inline-block;
+}
+
+.site-footer a:focus-visible {
+    outline: 2px solid var(--background-color);
+    outline-offset: 4px;
+}
