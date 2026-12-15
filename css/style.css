@@ -88,3 +88,49 @@ keeps the photo from stretching as it gets wider or narrower. */
         margin-top: 0;
     }
 }
+.values {
+    padding: 24px;
+    background-color: var(--background-color);
+    color: var(--text-color);
+}
+
+/* Start with one column so each card has room for its paragraph on mobile. */
+.values-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 16px;
+}
+
+.value-card {
+    padding: 16px;
+    background-color: #fff;
+    border: 1px solid var(--primary-color);
+}
+
+.value-card h3 {
+    margin: 0 0 12px;
+    text-align: center;
+}
+
+.value-card p {
+    margin: 0;
+    line-height: 1.5;
+}
+
+/* Two columns fit on tablet, with the third card starting a new row. */
+@media (min-width: 768px) {
+    .values-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+/* On desktop, all three cards fit across one row. */
+@media (min-width: 1024px) {
+    .values {
+        padding: 40px;
+    }
+
+    .values-grid {
+        grid-template-columns: 1fr 1fr 1fr;
+    }
+}
