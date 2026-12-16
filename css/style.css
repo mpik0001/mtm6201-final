@@ -189,3 +189,38 @@ keeps the photo from stretching as it gets wider or narrower. */
     outline: 2px solid var(--background-color);
     outline-offset: 4px;
 }
+
+/* Move the link above the page so it stays out of sight
+   while still being reachable with the Tab key. */
+.skip-link {
+    position: absolute;
+    top: 8px;
+    left: 8px;
+    z-index: 10;
+    padding: 8px 12px;
+    background-color: var(--background-color);
+    color: var(--primary-color);
+    transform: translateY(-150%);
+}
+
+/* Bring the link into view when it receives focus so the user
+   can see where they are before pressing Enter. */
+.skip-link:focus {
+    transform: translateY(0);
+    outline: 2px solid var(--primary-color);
+}
+/* Stack the logo and navigation on phones so the links
+   have their own row instead of squeezing beside the logo. */
+.site-header {
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+/* Switch back to a horizontal header when there is
+   enough room for the logo and navigation side by side. */
+@media (min-width: 600px) {
+    .site-header {
+        flex-direction: row;
+        align-items: center;
+    }
+}
