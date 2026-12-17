@@ -351,3 +351,26 @@ keeps the photo from stretching as it gets wider or narrower. */
         align-items: center;
     }
 }
+/* Place the logo and social links on the same row when they fit. */
+.site-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 16px;
+}
+
+/* Keep the icons together and give each link room to tap. */
+.social-links {
+    display: flex;
+    gap: 8px;
+}
+
+.social-links a {
+    display: block;
+    padding: 10px;
+}
+
+.social-links img {
+    display: block;
+}
