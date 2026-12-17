@@ -7,9 +7,9 @@
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-    <!-- Give keyboard users a way to jump past the navigation.
-     The link points to the matching id on the main element. -->
- <a class="skip-link" href="#main-content">Skip to main content</a>
+    <!-- Let keyboard users skip the navigation. -->
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
     <header class="site-header">
         <a class="site-logo" href="index.html">
             <img src="images/logo.svg" alt="Plant Palette home">
@@ -24,7 +24,7 @@
         </nav>
     </header>
 
-    <main id="main-content">
+    <main id="main-content" tabindex="-1">
         <section class="menu">
             <h1>Our Menu</h1>
             <p>
@@ -35,6 +35,7 @@
                 Ginger Lemon Fizz for a bright, refreshing finish.
             </p>
 
+            <!-- Show the three dishes in the menu grid. -->
             <div class="menu-grid">
                 <article class="menu-card">
                     <img
@@ -78,12 +79,35 @@
                     </p>
                 </article>
             </div>
+
+            <!-- Put the drinks and their photo below the dishes. -->
+            <section class="drinks">
+                <div class="drinks-content">
+                    <h2>Drinks &amp; Refreshments</h2>
+
+                    <h3>Ginger Lemon Fizz</h3>
+                    <p>Fresh ginger and lemon topped with sparkling water.</p>
+
+                    <h3>Berry Hibiscus Tea</h3>
+                    <p>Tart hibiscus tea chilled with raspberries and blueberries.</p>
+
+                    <h3>Fresh Mint Lemonade</h3>
+                    <p>Freshly squeezed lemons, mint leaves and a touch of sweetness.</p>
+                </div>
+
+                <img
+                    class="drinks-photo"
+                    src="images/house-refreshments.png"
+                    alt="Three house refreshments on a wooden counter."
+                >
+            </section>
         </section>
     </main>
+
     <footer class="site-footer">
-    <a class="site-logo" href="index.html">
-        <img src="images/logo.svg" alt="Plant Palette home">
-    </a>
-</footer>
+        <a class="site-logo" href="index.html">
+            <img src="images/logo.svg" alt="Plant Palette home">
+        </a>
+    </footer>
 </body>
 </html>

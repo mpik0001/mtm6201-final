@@ -6,51 +6,72 @@
     <title>Plant Palette | Home</title>
     <link rel="stylesheet" href="css/style.css">
 </head>
-<body>
-    <!-- Give keyboard users a way to jump past the navigation.
-     The link points to the matching id on the main element. -->
- <a class="skip-link" href="#main-content">Skip to main content</a>
-  <header class="site-header">
-    <a class="site-logo" href="index.html">
-        <img src="images/logo.svg" alt="Plant Palette home">
-    </a>
+<body class="home-page">
+    <!-- Let keyboard users skip the menu. -->
+    <a class="skip-link" href="#main-content">Skip to main content</a>
 
-    <nav class="site-nav" aria-label="Main navigation">
-        <ul>
-            <li><a href="index.html" aria-current="homepage">Home</a></li>
-            <li><a href="our-story.html">Our Story</a></li>
-            <li><a href="our-menu.html">Our Menu</a></li>
-        </ul>
-    </nav>
-  </header>
-  <main id="main-content">
-    <section class="hero">
-        <div class="hero-content">
-            <h1>Plant-based meals for a healthier planet</h1>
-            <p>
-                Come for a satisfying meal, made with care and full of flavour.
-                Stay curious about the people, fresh ingredients, and stories
-                that bring every dish to life.
-            </p>
-            <a class="hero-link" href="our-story.html">Learn more</a>
-        </div>
+    <header class="site-header">
+        <a class="site-logo" href="index.html">
+            <img src="images/logo.svg" alt="Plant Palette home">
+        </a>
 
-        <picture class="hero-photo">
-            <source media="(min-width: 600px)" srcset="images/hero-large.webp">
+        <nav class="site-nav" aria-label="Main navigation">
+            <ul>
+                <li><a href="index.html" aria-current="page">Home</a></li>
+                <li><a href="our-story.html">Our Story</a></li>
+                <li><a href="our-menu.html">Our Menu</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="main-content" tabindex="-1">
+        <section class="hero">
+            <!-- Use the larger photo on wider screens. -->
+            <picture class="hero-photo">
+                <source media="(min-width: 600px)" srcset="images/hero-large.webp">
+                <img
+                    src="images/hero-small.webp"
+                    alt="A farmer hands a bunch of carrots to a customer at an outdoor market."
+                    width="320"
+                    height="220"
+                >
+            </picture>
+
+            <div class="hero-content">
+                <h1>Plant-based meals for a healthier planet</h1>
+                <p>
+                    Come for a satisfying meal, made with care and full of flavour.
+                    Stay curious about the people, fresh ingredients, and stories
+                    that bring every dish to life.
+                </p>
+                <a class="hero-link" href="our-story.html">Learn more</a>
+            </div>
+        </section>
+
+        <section class="kitchen">
             <img
-                src="images/hero-small.webp"
-                alt="A farmer hands a bunch of carrots to a customer at an outdoor market."
-                width="320"
-                height="220"
+                class="kitchen-photo"
+                src="images/roasted-carrots.png"
+                alt="A chef plates roasted carrots and fresh carrot ribbons."
             >
-        </picture>
-    </section>
-</main>
-<footer class="site-footer">
-    <a class="site-logo" href="index.html">
-        <img src="images/logo.svg" alt="Plant Palette home">
-    </a>
-</footer>
-    
+
+            <div class="kitchen-content">
+                <p class="kitchen-label">INSIDE OUR KITCHEN</p>
+                <h2>From market to table</h2>
+                <p>
+                    At Plant Palette, we let the harvest guide us. When carrots come
+                    in sweet and crisp, we shave some into ribbons and roast the rest
+                    until the edges turn golden.
+                </p>
+                <a class="hero-link" href="our-menu.html">View Our Menu</a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <a class="site-logo" href="index.html">
+            <img src="images/logo.svg" alt="Plant Palette home">
+        </a>
+    </footer>
 </body>
 </html>

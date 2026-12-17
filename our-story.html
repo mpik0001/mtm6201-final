@@ -3,79 +3,123 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-     <title>Plant Palette | Our Story</title>
+    <title>Plant Palette | Our Story</title>
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-    <!-- Give keyboard users a way to jump past the navigation.
-     The link points to the matching id on the main element. -->
- <a class="skip-link" href="#main-content">Skip to main content</a>
+    <!-- Let keyboard users go straight to the main content. -->
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
     <header class="site-header">
-    <a class="site-logo" href="our-story.html">
-        <img src="images/logo.svg" alt="Plant Palette home">
-    </a>
+        <a class="site-logo" href="index.html">
+            <img src="images/logo.svg" alt="Plant Palette home">
+        </a>
 
-    <nav class="site-nav" aria-label="Main navigation">
-        <ul>
-            <li><a href="index.html">Home</a></li>
-            <li><a href="our-story.html" aria-current="our-story">Our Story</a></li>
-            <li><a href="our-menu.html">Our Menu</a></li>
-        </ul>
-    </nav>
-  </header>
-    <main>
-     <section class="story-intro">
-      <h1>Good food brings people together</h1>
+        <nav class="site-nav" aria-label="Main navigation">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="our-story.html" aria-current="page">Our Story</a></li>
+                <li><a href="our-menu.html">Our Menu</a></li>
+            </ul>
+        </nav>
+    </header>
 
-         <!-- The browser uses the smaller photo by default and switches
-         to the larger file when the screen is at least 600px wide. -->
-       <picture class="story-photo">
-        <source
-            media="(min-width: 600px)"
-            srcset="images/restaurant-large.webp"
-        >
-        <img
-            src="images/restaurant-small.webp"
-            alt="Wooden tables and chairs inside a restaurant filled with plants."
-            width="640"
-            height="427"
-        >
-       </picture>
+    <main id="main-content" tabindex="-1">
+        <section class="story-intro">
+            <h1>Good food brings people together</h1>
 
-       <p>
-        Plant Palette began with a simple idea: creating a plant-based kitchen
-        built around good food, a shared table, and care for people. A meal made
-        with vegetables, grains, and pulses can be comforting, satisfying, and
-        worth sharing.
-       </p>
-     </section>
-      <section class="values">
-    <h2>Our Values</h2>
+            <!-- Use the larger photo on screens 600 pixels wide or more. -->
+            <picture class="story-photo">
+                <source
+                    media="(min-width: 600px)"
+                    srcset="images/restaurant-large.webp"
+                >
+                <img
+                    src="images/restaurant-small.webp"
+                    alt="Wooden tables and chairs inside a restaurant filled with plants."
+                    width="640"
+                    height="427"
+                >
+            </picture>
 
-    <div class="values-grid">
-        <div class="value-card">
-            <h3>Local Sourcing</h3>
-            <p></p>
-        </div>
+            <p>
+                Plant Palette began with a simple idea: creating a plant-based kitchen
+                built around good food, a shared table, and care for people. A meal made
+                with vegetables, grains, and pulses can be comforting, satisfying, and
+                worth sharing.
+            </p>
+        </section>
 
-        <div class="value-card">
-            <h3>Thoughtful Ingredients</h3>
-            <p></p>
-        </div>
+        <section class="values">
+            <h2>Our Values</h2>
 
-        <div class="value-card">
-            <h3>Less Waste</h3>
-            <p></p>
-        </div>
-    </div>
-</section>
+            <div class="values-grid">
+                <div class="value-card">
+                    <h3>Local Sourcing</h3>
+                    <p>
+                        We look to nearby growers and the changing seasons for
+                        inspiration. When tomatoes are at their sweetest or fresh
+                        herbs are plentiful, we build dishes around them. It’s a way
+                        to bring the flavours of the season to our table and support
+                        the people who grow our food.
+                    </p>
+                </div>
+
+                <div class="value-card">
+                    <h3>Thoughtful Ingredients</h3>
+                    <p>
+                        We give vegetables, beans, and grains room to shine. Roasting
+                        brings out the sweetness of a sweet potato, while a squeeze
+                        of lemon and a handful of herbs can brighten a bowl of
+                        chickpeas. We want every meal to feel satisfying, whether
+                        you eat plant-based every day or are trying it for the first
+                        time.
+                    </p>
+                </div>
+
+                <div class="value-card">
+                    <h3>Less Waste</h3>
+                    <p>
+                        We look for ways to use more of what we bring into the
+                        kitchen. Herb stems can add flavour to stock, and broccoli
+                        stalks can be sliced and roasted alongside the florets.
+                        Small choices like these help us make the most of each
+                        ingredient.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <section class="team" aria-labelledby="team-heading">
+            <!-- Keep the team photo with the other site images. -->
+            <img
+                class="team-photo"
+                src="images/kitchen-team.png"
+                alt="Kitchen team preparing vegetables."
+            >
+
+            <div class="team-content">
+                <h2 id="team-heading">Meet Our Team</h2>
+
+                <p>
+                    Before the doors open, we gather around the kitchen counter.
+                    Someone passes a spoon, someone reaches for a lemon, and we
+                    taste the first batch together.
+                </p>
+
+                <p>
+                    That same spirit carries into the dining room. If you’re
+                    curious about an ingredient or need help choosing a dish,
+                    just ask us.
+                </p>
+            </div>
+        </section>
     </main>
-   
-<footer class="site-footer">
-    <a class="site-logo" href="index.html">
-        <img src="images/logo.svg" alt="Plant Palette home">
-    </a>
-</footer>
-    
+
+    <footer class="site-footer">
+        <a class="site-logo" href="index.html">
+            <img src="images/logo.svg" alt="Plant Palette home">
+        </a>
+    </footer>
 </body>
 </html>
