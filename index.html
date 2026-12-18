@@ -24,8 +24,56 @@
         </nav>
     </header>
 
-    <main id="main-content" tabindex="-1">
+    <main id="main-content">
         <section class="hero">
+            <!-- ==================== AI ASSISTANCE ====================
+
+Tool: ChatGPT
+
+1. PROMPT
+
+Help me use the picture element in my homepage hero
+section to display a smaller image on mobile screens
+and a larger image on screens that are 600px or wider?
+
+
+3. AI RESPONSE (SUMMARIZED)
+
+Use the picture element to allow the browser to select
+a different image depending on the screen width.
+
+The source element contains the larger image, while
+the img element provides the default image for smaller
+screens.
+
+Setting the width to 100% and the height to auto allows
+the image to adjust to its container without stretching.
+
+
+HTML SOLUTION:
+
+<picture class="hero-photo">
+    <source media="(min-width: 600px)"
+            srcset="images/hero-large.webp">
+
+    <img
+        src="images/hero-small.webp"
+        alt="A farmer hands a bunch of carrots to a customer at an outdoor market."
+        width="320"
+        height="220"
+    >
+</picture>
+
+
+CSS SOLUTION:
+
+.hero-photo img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+===================================================== -->
+
             <!-- Use the larger photo on wider screens. -->
             <picture class="hero-photo">
                 <source media="(min-width: 600px)" srcset="images/hero-large.webp">

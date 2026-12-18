@@ -117,6 +117,56 @@ keeps the photo from stretching as it gets wider or narrower. */
     line-height: 1.5;
 }
 
+/* Stack the image and text on smaller screens. */
+.story-intro {
+    display: flex;
+    flex-direction: column;
+    background-color: var(--background-color);
+}
+
+/* Make the image responsive without stretching it. */
+.story-photo img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+/* Add space around the text for better readability. */
+.story-text {
+    padding: 30px;
+}
+
+.story-text h1 {
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+.story-text p {
+    font-size: 20px;
+    line-height: 1.5;
+    margin-bottom: 30px;
+}
+
+/* Place the image on the left and the text on
+   the right when the screen is wider. */
+@media (min-width: 1024px) {
+    .story-intro {
+        flex-direction: row;
+        align-items: center;
+    }
+
+    /* Allow both sections to share the available space. */
+    .story-photo,
+    .story-text {
+        flex: 1;
+        min-width: 0;
+    }
+
+    .story-text h1 {
+        font-size: 40px;
+    }
+}
+
 /* Two columns fit on tablet, with the third card starting a new row. */
 @media (min-width: 768px) {
     .values-grid {

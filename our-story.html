@@ -23,34 +23,204 @@
             </ul>
         </nav>
     </header>
+<!-- ==================== AI ASSISTANCE ====================
 
-    <main id="main-content" tabindex="-1">
+Tool: ChatGPT
+
+1. ORIGINAL CODE BEFORE AI ASSISTANCE
+
+<section class="story-intro">
+    <h1>Good food brings people together</h1>
+
+    <picture class="story-photo">
+        <source
+            media="(min-width: 600px)"
+            srcset="images/restaurant-large.webp"
+        >
+        <img
+            src="images/restaurant-small.webp"
+            alt="Wooden tables and chairs inside a restaurant filled with plants."
+            width="640"
+            height="427"
+        >
+    </picture>
+
+    <p>
+        Plant Palette began with a simple idea: creating a plant-based kitchen
+        built around good food, a shared table, and care for people. A meal made
+        with vegetables, grains, and pulses can be comforting, satisfying, and
+        worth sharing.
+    </p>
+</section>
+
+2. PROMPT
+
+"How to I fix the heading, paragraph and image layout based on the wireframes attached"
+
+A screenshot of the current website layout and wireframes were also provided. 
+The heading was above the image, and the paragraph stretched
+across the entire page. The image needed to be positioned
+on the left and the heading and paragraph on the right.
+
+
+3. AI RESPONSE (SUMMARIZED)
+Group the heading, paragraph and button inside a div called
+story-text.
+
+HTML SOLUTION:
+
+<section class="story-intro">
+
+    <picture class="story-photo">
+        <source media="(min-width: 600px)"
+                srcset="images/restaurant-large.webp">
+
+        <img src="images/restaurant-small.webp"
+             alt="Restaurant with wooden tables and indoor plants">
+    </picture>
+
+    <div class="story-text">
+        <h1>Good food brings people together</h1>
+
+        <p>
+            Plant Palette began with a simple idea: creating
+            a plant-based kitchen built around good food,
+            a shared table, and care for people. A meal made
+            with vegetables, grains, and pulses can be comforting,
+            satisfying, and worth sharing.
+        </p>
+
+        <a href="#values" class="hero-link">Read more</a>
+    </div>
+
+</section>
+
+Change the opening tag of the values section to:
+
+<section class="values" id="values">
+
+CSS SOLUTION:
+
+.story-intro {
+    background-color: var(--background-color);
+}
+
+.story-photo img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.story-text {
+    padding: 30px;
+}
+
+.story-text h1 {
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+.story-text p {
+    font-size: 20px;
+    line-height: 1.5;
+    margin-bottom: 30px;
+}
+
+@media (min-width: 1024px) {
+    .story-intro {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        align-items: center;
+    }
+
+    .story-text h1 {
+        font-size: 40px;
+    }
+}
+
+4. FOLLOW-UP PROMPT
+
+"why not using flex box"
+
+5. AI RESPONSE (SUMMARIZED)
+
+Flexbox can also be used to position the image and text
+side by side. The same HTML structure can be maintained
+while changing the CSS layout.
+
+CSS SOLUTION USING FLEXBOX:
+
+.story-intro {
+    display: flex;
+    flex-direction: column;
+    background-color: var(--background-color);
+}
+
+.story-photo img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.story-text {
+    padding: 30px;
+}
+
+.story-text h1 {
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+.story-text p {
+    font-size: 20px;
+    line-height: 1.5;
+    margin-bottom: 30px;
+}
+
+@media (min-width: 1024px) {
+    .story-intro {
+        flex-direction: row;
+        align-items: center;
+    }
+
+    .story-photo,
+    .story-text {
+        flex: 1;
+        min-width: 0;
+    }
+}
+==================================== -->
+    <main id="main-content">
         <section class="story-intro">
-            <h1>Good food brings people together</h1>
 
-            <!-- Use the larger photo on screens 600 pixels wide or more. -->
-            <picture class="story-photo">
-                <source
-                    media="(min-width: 600px)"
-                    srcset="images/restaurant-large.webp"
-                >
-                <img
-                    src="images/restaurant-small.webp"
-                    alt="Wooden tables and chairs inside a restaurant filled with plants."
-                    width="640"
-                    height="427"
-                >
-            </picture>
+    <!-- Load the larger image when the screen is wider. -->
+    <picture class="story-photo">
+        <source media="(min-width: 600px)"
+                srcset="images/restaurant-large.webp">
 
-            <p>
-                Plant Palette began with a simple idea: creating a plant-based kitchen
-                built around good food, a shared table, and care for people. A meal made
-                with vegetables, grains, and pulses can be comforting, satisfying, and
-                worth sharing.
-            </p>
-        </section>
+        <img src="images/restaurant-small.webp"
+             alt="Restaurant with wooden tables and indoor plants">
+    </picture>
 
-        <section class="values">
+    <!-- Keep the heading, paragraph and button together
+         so they can appear beside the image. -->
+    <div class="story-text">
+        <h1>Good food brings people together</h1>
+
+        <p>
+            Plant Palette began with a simple idea: creating
+            a plant-based kitchen built around good food,
+            a shared table, and care for people. A meal made
+            with vegetables, grains, and pulses can be comforting,
+            satisfying, and worth sharing.
+        </p>
+
+        <a href="#values" class="hero-link">Read more</a>
+    </div>
+
+</section>
+
+        <section class="values" id="values">
             <h2>Our Values</h2>
 
             <div class="values-grid">
